@@ -1,0 +1,6 @@
+mysql-connector-python
+pandas
+jupyter
+matplotlib
+seaborn
+python-dotenv

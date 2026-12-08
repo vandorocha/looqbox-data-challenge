@@ -1,0 +1,4 @@
+.env/
+database.env
+NOTAS.txt
+.venv/
